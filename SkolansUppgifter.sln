@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Loopar", "Loopar\Loopar.csproj", "{28420B48-4EF6-4B5B-91C9-589650F48D26}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Loopar_02", "Loopar_02\Loopar_02.csproj", "{710F1092-B298-4831-B78D-694D81C332AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{28420B48-4EF6-4B5B-91C9-589650F48D26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28420B48-4EF6-4B5B-91C9-589650F48D26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28420B48-4EF6-4B5B-91C9-589650F48D26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28420B48-4EF6-4B5B-91C9-589650F48D26}.Release|Any CPU.Build.0 = Release|Any CPU
+		{710F1092-B298-4831-B78D-694D81C332AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{710F1092-B298-4831-B78D-694D81C332AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{710F1092-B298-4831-B78D-694D81C332AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{710F1092-B298-4831-B78D-694D81C332AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {63AF0218-F498-4DE1-B9F6-2433CEF119D5}
+	EndGlobalSection
+EndGlobal
